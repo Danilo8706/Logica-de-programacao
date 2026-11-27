@@ -1,0 +1,3 @@
+def fac():
+    numero2 = numero
+    for contador in range ()

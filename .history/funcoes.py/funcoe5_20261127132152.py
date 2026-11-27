@@ -1,0 +1,14 @@
+
+def fac():
+    numero2 = numero
+    resultado = 0
+    numero2 == numero
+    for contador in range (numero):
+        resultado = resultado * numero2
+        numero = valor * resultado
+        numero2 += -1
+    print (numero)
+
+
+numero = int(input("digite o numero"))
+fac()
